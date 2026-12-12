@@ -12,8 +12,13 @@
       "SponsoredTopSites": false,
       "Highlights": false,
       "Pocket": false,
+      "Stories": false,
       "SponsoredPocket": false,
-      "Snippets": false
+      "SponsoredStories": false,
+      "Snippets": false,
+      "Widgets": {
+        "Enabled": false
+      }
     },
     "UserMessaging": {
       "WhatsNew": false,
@@ -34,13 +39,18 @@
       "datareporting.policy.dataSubmissionPolicyBypassNotification": {
         "Value": true,
         "Status": "default"
+      },
+      "browser.newtabpage.activity-stream.showSponsoredCheckboxes": {
+        "Value": false,
+        "Status": "default"
       }
     },
     "ExtensionSettings": {
       "foxyproxy@eric.h.jung": {
         "installation_mode": "normal_installed",
         "install_url": "file:///usr/local/share/firefox-extensions/foxyproxy-standard.xpi",
-        "default_area": "navbar"
+        "default_area": "navbar",
+        "private_browsing": true
       },
       "wappalyzer@crunchlabz.com": {
         "installation_mode": "normal_installed",

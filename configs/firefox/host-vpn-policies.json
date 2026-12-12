@@ -1,5 +1,28 @@
 {
   "policies": {
+    "OverrideFirstRunPage": "",
+    "OverridePostUpdatePage": "",
+    "FirefoxHome": {
+      "Search": true,
+      "TopSites": true,
+      "SponsoredTopSites": false,
+      "Highlights": false,
+      "Pocket": false,
+      "Stories": false,
+      "SponsoredPocket": false,
+      "SponsoredStories": false,
+      "Snippets": false,
+      "Widgets": {
+        "Enabled": false
+      }
+    },
+    "UserMessaging": {
+      "WhatsNew": false,
+      "ExtensionRecommendations": false,
+      "FeatureRecommendations": false,
+      "MoreFromMozilla": false,
+      "SkipOnboarding": true
+    },
     "Preferences": {
       "extensions.activeThemeID": {
         "Value": "firefox-compact-dark@mozilla.org",
@@ -12,13 +35,18 @@
       "network.proxy.allow_hijacking_localhost": {
         "Value": true,
         "Status": "default"
+      },
+      "browser.newtabpage.activity-stream.showSponsoredCheckboxes": {
+        "Value": false,
+        "Status": "default"
       }
     },
     "ExtensionSettings": {
       "foxyproxy@eric.h.jung": {
         "installation_mode": "normal_installed",
         "install_url": "https://addons.mozilla.org/firefox/downloads/latest/foxyproxy-standard/latest.xpi",
-        "default_area": "navbar"
+        "default_area": "navbar",
+        "private_browsing": true
       },
       "@testpilot-containers": {
         "installation_mode": "normal_installed",

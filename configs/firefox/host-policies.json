@@ -1,5 +1,28 @@
 {
   "policies": {
+    "OverrideFirstRunPage": "",
+    "OverridePostUpdatePage": "",
+    "FirefoxHome": {
+      "Search": true,
+      "TopSites": true,
+      "SponsoredTopSites": false,
+      "Highlights": false,
+      "Pocket": false,
+      "Stories": false,
+      "SponsoredPocket": false,
+      "SponsoredStories": false,
+      "Snippets": false,
+      "Widgets": {
+        "Enabled": false
+      }
+    },
+    "UserMessaging": {
+      "WhatsNew": false,
+      "ExtensionRecommendations": false,
+      "FeatureRecommendations": false,
+      "MoreFromMozilla": false,
+      "SkipOnboarding": true
+    },
     "Preferences": {
       "extensions.activeThemeID": {
         "Value": "firefox-compact-dark@mozilla.org",
@@ -7,6 +30,10 @@
       },
       "layout.css.prefers-color-scheme.content-override": {
         "Value": 0,
+        "Status": "default"
+      },
+      "browser.newtabpage.activity-stream.showSponsoredCheckboxes": {
+        "Value": false,
         "Status": "default"
       }
     }
