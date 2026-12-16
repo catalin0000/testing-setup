@@ -30,6 +30,7 @@ micro
 openvpn
 wireguard-tools
 resolvconf
+iptables
 iputils-ping
 dnsutils
 netcat-traditional
